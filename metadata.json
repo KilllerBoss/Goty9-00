@@ -1,0 +1,7 @@
+{
+  "name": "Goty of Copy of 9:00",
+  "description": "Ein AI-gesteuertes High-Performance System. Sammelt Daten, optimiert Verhalten, erstellt Datensets für Finetuning. Optimiert für Samsung S24 Ultra.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
